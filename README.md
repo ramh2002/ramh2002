@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Ramesh Bheemaray Hadimani</h1>
+  <h1>Ramesh Hadimani</h1>
   <h3>Embedded Systems & Verification Engineer | C, Python, Robot Framework, Automotive & Aerospace V&V, AI Tooling</h3>
   <p>
     <a href="https://linkedin.com/in/your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
